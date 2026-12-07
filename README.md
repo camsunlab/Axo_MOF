@@ -6,6 +6,8 @@
 
 This repository contains the software, analysis workflows, and supporting assets for **Axo**, a modular autonomous platform for solution-phase batch synthesis. The platform integrates robotic reagent delivery, programmable tool changing, cyclic in situ UV–Vis measurements, kinetic model fitting, and Bayesian optimization with kinetics-aware execution to select **what formulation to test** and **how the experiment should be executed**. ZIF-67 is the principal case study; a supplementary ZIF-8 demonstration is reported in the Supplementary Information (SI).
 
+[Main figure notebook](Code/reproduce_paper.ipynb) · [Setup and data guide](Code/README_paper_reproduction.md)
+
 ---
 
 ## 🌟 Key Features
@@ -399,6 +401,7 @@ Each recorded experiment folder contains `spectra/`, `references/`, `experiment_
 | --- | --- |
 | Main ZIF-67 study: original BO and sampling data | Original experiment folders under [Dataset/](Dataset/) |
 | Main ZIF-67 study: added fixed-execution BO batches | [Dataset/ZIF67_fixed_execution/raw/](Dataset/ZIF67_fixed_execution/raw/) |
+| Main ZIF-67 study: Cambridge repeats and plotting inputs | [Repeat records](Dataset/ZIF67_repeats/raw/) · [Plotting inputs](Dataset/figure_inputs/) |
 | Supplementary ZIF-8 demonstration | [Campaign data and run records](Dataset/ZIF8_20261104/) and [benchmark data](Dataset/ZIF8_benchmark/raw/) |
 
 The fixed-execution folder contains the two added five-vial batches; earlier and shared inputs remain in their original locations under `Dataset/`. The ZIF-8 archive includes the original executed notebook and decisions, with details in its [README](Dataset/ZIF8_20261104/README.md).

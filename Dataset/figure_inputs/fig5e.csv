@@ -1,0 +1,7 @@
+campaign,laboratory,reported_kn_min_inv,refit_kn_min_inv,raw_spectrum,operations_log
+maximin,UW,0.43,0.43073904245626016,benchmark sampling-6_Zuyang_20251201_204110/spectra/B3.csv,benchmark sampling-6_Zuyang_20251201_204110/operations_log.txt
+maximin,Cambridge,0.25,0.24946524255428162,ZIF67_repeats/raw/maximin_test_Zuyang_20261027_103641/spectra/A2.csv,ZIF67_repeats/raw/maximin_test_Zuyang_20261027_103641/operations_log.txt
+adaptive,UW,2.33,2.333753852218955,BO-5_Zuyang_20251121_140707/spectra/A1.csv,BO-5_Zuyang_20251121_140707/operations_log.txt
+adaptive,Cambridge,10.0,9.999999999948376,ZIF67_repeats/raw/repeat_batch-2_Zuyang_20261017_190228/spectra/A1.csv,ZIF67_repeats/raw/repeat_batch-2_Zuyang_20261017_190228/operations_log.txt
+adaptive,Cambridge,0.77,0.7664295259142644,ZIF67_repeats/raw/repeat_batch-2_Zuyang_20261017_190228/spectra/A2.csv,ZIF67_repeats/raw/repeat_batch-2_Zuyang_20261017_190228/operations_log.txt
+adaptive,Cambridge,3.85,3.8750483137685214,ZIF67_repeats/raw/addition_order_test_Zuyang_20261022_175735/spectra/A1.csv,ZIF67_repeats/raw/addition_order_test_Zuyang_20261022_175735/operations_log.txt
