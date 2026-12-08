@@ -1,0 +1,251 @@
+[2026-10-22 17:58:01] Picked Up Spectrometer
+[2026-10-22 17:58:10] Configured Spectrometer
+[2026-10-22 17:58:10] Positioned Probe to collect the dark reference spectrum. 
+Kindly switch off the probe light
+[2026-10-22 17:58:25] Recording dark reference spectrum
+[2026-10-22 17:58:31] Kindly switch on the probe light
+[2026-10-22 17:58:38] Recording white reference spectrum
+[2026-10-22 17:58:52] Parked Spectrometer
+[2026-10-22 17:59:01] Picked Up Single Syringe
+[2026-10-22 18:00:38] Vial A1 on Slot 2 filled with 3.0 ml solvent
+[2026-10-22 18:00:38] Sleep for 3 seconds to let the drops fall off
+[2026-10-22 18:00:51] Vial A2 on Slot 2 filled with 3.0 ml solvent
+[2026-10-22 18:00:51] Sleep for 3 seconds to let the drops fall off
+[2026-10-22 18:01:09] Single Syringe reset and position: -0.0
+[2026-10-22 18:01:19] Parked Single Syringe
+[2026-10-22 18:01:30] Picked Up Dual Syringe
+[2026-10-22 18:02:32] Dual Syringe Drive 0 (metal precursor) Refilled
+[2026-10-22 18:03:34] Dual Syringe Drive 1 (organic precursor) Refilled
+[2026-10-22 18:03:34] Vial A1 on Slot 2: addition order = metal precursor -> organic precursor
+[2026-10-22 18:03:50] Sleeping for 3 seconds to let the drops fall off
+[2026-10-22 18:03:53] Vial A1 on Slot 2 filled with 2.3 ml metal precursor 
+[2026-10-22 18:04:05] Sleeping for 3 seconds to let the drops fall off
+[2026-10-22 18:04:08] Vial A1 on Slot 2 filled with 2.7 ml organic precursor 
+[2026-10-22 18:04:08] Vial A1 on Slot 2 filled with 2.3 ml metal precursor and 2.7 ml organic precursor
+[2026-10-22 18:04:18] Parked Dual Syringe
+[2026-10-22 18:04:28] Picked Up Single Syringe
+[2026-10-22 18:04:58] Vial A1 on Slot 2 mixed
+[2026-10-22 18:05:07] Parked Single Syringe
+[2026-10-22 18:05:16] Picked Up Spectrometer
+[2026-10-22 18:05:38] Spectrum recorded for vial A1 on Slot 2 at 0 mins
+[2026-10-22 18:06:00] Washed Spectrometer Probe 3 Times
+[2026-10-22 18:06:09] Parked Spectrometer 
+[2026-10-22 18:06:20] Picked Up Dual Syringe
+[2026-10-22 18:06:20] Vial A2 on Slot 2: addition order = organic precursor -> metal precursor
+[2026-10-22 18:06:35] Sleeping for 3 seconds to let the drops fall off
+[2026-10-22 18:06:38] Vial A2 on Slot 2 filled with 2.7 ml organic precursor 
+[2026-10-22 18:06:51] Sleeping for 3 seconds to let the drops fall off
+[2026-10-22 18:06:54] Vial A2 on Slot 2 filled with 2.3 ml metal precursor 
+[2026-10-22 18:06:54] Vial A2 on Slot 2 filled with 2.3 ml metal precursor and 2.7 ml organic precursor
+[2026-10-22 18:07:04] Parked Dual Syringe
+[2026-10-22 18:07:14] Picked Up Single Syringe
+[2026-10-22 18:07:43] Vial A2 on Slot 2 mixed
+[2026-10-22 18:07:52] Parked Single Syringe
+[2026-10-22 18:08:02] Picked Up Spectrometer
+[2026-10-22 18:08:24] Spectrum recorded for vial A2 on Slot 2 at 0 mins
+[2026-10-22 18:08:46] Washed Spectrometer Probe 3 Times
+[2026-10-22 18:08:55] Parked Spectrometer 
+[2026-10-22 18:09:06] Picked Up Vacuum Gripper
+[2026-10-22 18:09:24] Put Lid to Samples
+[2026-10-22 18:09:42] Put Lid to Solvent
+[2026-10-22 18:09:50] Parked Vacuum Gripper
+[2026-10-22 18:10:01] Picked Up Dual Syringe
+[2026-10-22 18:10:44] Dual Syringe Drive 0 reset and position: 0.0
+[2026-10-22 18:10:44] Dual Syringe Drive 1 reset and position: -0.0
+[2026-10-22 18:10:56] Parked Dual Syringe
+[2026-10-22 18:11:07] Picked Up Vacuum Gripper
+[2026-10-22 18:11:30] Picked Lid from Slot 4 and Placed Lid in Slot 1
+[2026-10-22 18:11:39] Parked Vacuum Gripper
+[2026-10-22 18:11:49] Picked Up Vacuum Gripper
+[2026-10-22 18:12:11] Remove Lid From Solvent
+[2026-10-22 18:12:27] Remove Lid From Samples
+[2026-10-22 18:12:35] Parked Vacuum Gripper
+[2026-10-22 18:12:44] Picked Up Spectrometer
+[2026-10-22 18:13:08] Spectrum recorded for vial A1 on Slot 2 at 5 mins
+[2026-10-22 18:13:29] Washed Spectrometer Probe 3 Times
+[2026-10-22 18:13:39] Parked Spectrometer 
+[2026-10-22 18:13:48] Picked Up Spectrometer
+[2026-10-22 18:14:10] Spectrum recorded for vial A2 on Slot 2 at 5 mins
+[2026-10-22 18:14:32] Washed Spectrometer Probe 3 Times
+[2026-10-22 18:14:41] Parked Spectrometer 
+[2026-10-22 18:14:52] Picked Up Vacuum Gripper
+[2026-10-22 18:15:10] Put Lid to Samples
+[2026-10-22 18:15:28] Put Lid to Solvent
+[2026-10-22 18:15:36] Parked Vacuum Gripper
+[2026-10-22 18:16:47] Picked Up Vacuum Gripper
+[2026-10-22 18:17:09] Remove Lid From Solvent
+[2026-10-22 18:17:25] Remove Lid From Samples
+[2026-10-22 18:17:33] Parked Vacuum Gripper
+[2026-10-22 18:17:43] Picked Up Spectrometer
+[2026-10-22 18:18:07] Spectrum recorded for vial A1 on Slot 2 at 10 mins
+[2026-10-22 18:18:29] Washed Spectrometer Probe 3 Times
+[2026-10-22 18:18:38] Parked Spectrometer 
+[2026-10-22 18:18:47] Picked Up Spectrometer
+[2026-10-22 18:19:10] Spectrum recorded for vial A2 on Slot 2 at 10 mins
+[2026-10-22 18:19:32] Washed Spectrometer Probe 3 Times
+[2026-10-22 18:19:41] Parked Spectrometer 
+[2026-10-22 18:19:52] Picked Up Vacuum Gripper
+[2026-10-22 18:20:10] Put Lid to Samples
+[2026-10-22 18:20:28] Put Lid to Solvent
+[2026-10-22 18:20:36] Parked Vacuum Gripper
+[2026-10-22 18:21:47] Picked Up Vacuum Gripper
+[2026-10-22 18:22:09] Remove Lid From Solvent
+[2026-10-22 18:22:25] Remove Lid From Samples
+[2026-10-22 18:22:33] Parked Vacuum Gripper
+[2026-10-22 18:22:43] Picked Up Spectrometer
+[2026-10-22 18:23:07] Spectrum recorded for vial A1 on Slot 2 at 15 mins
+[2026-10-22 18:23:29] Washed Spectrometer Probe 3 Times
+[2026-10-22 18:23:38] Parked Spectrometer 
+[2026-10-22 18:23:47] Picked Up Spectrometer
+[2026-10-22 18:24:10] Spectrum recorded for vial A2 on Slot 2 at 15 mins
+[2026-10-22 18:24:31] Washed Spectrometer Probe 3 Times
+[2026-10-22 18:24:40] Parked Spectrometer 
+[2026-10-22 18:24:52] Picked Up Vacuum Gripper
+[2026-10-22 18:25:09] Put Lid to Samples
+[2026-10-22 18:25:28] Put Lid to Solvent
+[2026-10-22 18:25:36] Parked Vacuum Gripper
+[2026-10-22 18:26:47] Picked Up Vacuum Gripper
+[2026-10-22 18:27:08] Remove Lid From Solvent
+[2026-10-22 18:27:24] Remove Lid From Samples
+[2026-10-22 18:27:32] Parked Vacuum Gripper
+[2026-10-22 18:27:41] Picked Up Spectrometer
+[2026-10-22 18:28:07] Spectrum recorded for vial A1 on Slot 2 at 20 mins
+[2026-10-22 18:28:28] Washed Spectrometer Probe 3 Times
+[2026-10-22 18:28:37] Parked Spectrometer 
+[2026-10-22 18:28:46] Picked Up Spectrometer
+[2026-10-22 18:29:09] Spectrum recorded for vial A2 on Slot 2 at 20 mins
+[2026-10-22 18:29:31] Washed Spectrometer Probe 3 Times
+[2026-10-22 18:29:40] Parked Spectrometer 
+[2026-10-22 18:29:51] Picked Up Vacuum Gripper
+[2026-10-22 18:30:09] Put Lid to Samples
+[2026-10-22 18:30:27] Put Lid to Solvent
+[2026-10-22 18:30:35] Parked Vacuum Gripper
+[2026-10-22 18:31:46] Picked Up Vacuum Gripper
+[2026-10-22 18:32:08] Remove Lid From Solvent
+[2026-10-22 18:32:25] Remove Lid From Samples
+[2026-10-22 18:32:33] Parked Vacuum Gripper
+[2026-10-22 18:32:42] Picked Up Spectrometer
+[2026-10-22 18:33:07] Spectrum recorded for vial A1 on Slot 2 at 25 mins
+[2026-10-22 18:33:28] Washed Spectrometer Probe 3 Times
+[2026-10-22 18:33:37] Parked Spectrometer 
+[2026-10-22 18:33:46] Picked Up Spectrometer
+[2026-10-22 18:34:09] Spectrum recorded for vial A2 on Slot 2 at 25 mins
+[2026-10-22 18:34:31] Washed Spectrometer Probe 3 Times
+[2026-10-22 18:34:40] Parked Spectrometer 
+[2026-10-22 18:34:51] Picked Up Vacuum Gripper
+[2026-10-22 18:35:09] Put Lid to Samples
+[2026-10-22 18:35:27] Put Lid to Solvent
+[2026-10-22 18:35:35] Parked Vacuum Gripper
+[2026-10-22 18:36:46] Picked Up Vacuum Gripper
+[2026-10-22 18:37:08] Remove Lid From Solvent
+[2026-10-22 18:37:23] Remove Lid From Samples
+[2026-10-22 18:37:31] Parked Vacuum Gripper
+[2026-10-22 18:37:40] Picked Up Spectrometer
+[2026-10-22 18:38:05] Spectrum recorded for vial A1 on Slot 2 at 30 mins
+[2026-10-22 18:38:27] Washed Spectrometer Probe 3 Times
+[2026-10-22 18:38:36] Parked Spectrometer 
+[2026-10-22 18:38:45] Picked Up Spectrometer
+[2026-10-22 18:39:08] Spectrum recorded for vial A2 on Slot 2 at 30 mins
+[2026-10-22 18:39:30] Washed Spectrometer Probe 3 Times
+[2026-10-22 18:39:39] Parked Spectrometer 
+[2026-10-22 18:39:50] Picked Up Vacuum Gripper
+[2026-10-22 18:40:08] Put Lid to Samples
+[2026-10-22 18:40:26] Put Lid to Solvent
+[2026-10-22 18:40:34] Parked Vacuum Gripper
+[2026-10-22 18:41:45] Picked Up Vacuum Gripper
+[2026-10-22 18:42:06] Remove Lid From Solvent
+[2026-10-22 18:42:22] Remove Lid From Samples
+[2026-10-22 18:42:29] Parked Vacuum Gripper
+[2026-10-22 18:42:39] Picked Up Spectrometer
+[2026-10-22 18:43:03] Spectrum recorded for vial A1 on Slot 2 at 35 mins
+[2026-10-22 18:43:25] Washed Spectrometer Probe 3 Times
+[2026-10-22 18:43:34] Parked Spectrometer 
+[2026-10-22 18:43:43] Picked Up Spectrometer
+[2026-10-22 18:44:06] Spectrum recorded for vial A2 on Slot 2 at 35 mins
+[2026-10-22 18:44:28] Washed Spectrometer Probe 3 Times
+[2026-10-22 18:44:37] Parked Spectrometer 
+[2026-10-22 18:44:48] Picked Up Vacuum Gripper
+[2026-10-22 18:45:05] Put Lid to Samples
+[2026-10-22 18:45:24] Put Lid to Solvent
+[2026-10-22 18:45:32] Parked Vacuum Gripper
+[2026-10-22 18:46:42] Picked Up Vacuum Gripper
+[2026-10-22 18:47:05] Remove Lid From Solvent
+[2026-10-22 18:47:21] Remove Lid From Samples
+[2026-10-22 18:47:29] Parked Vacuum Gripper
+[2026-10-22 18:47:38] Picked Up Spectrometer
+[2026-10-22 18:48:03] Spectrum recorded for vial A1 on Slot 2 at 40 mins
+[2026-10-22 18:48:25] Washed Spectrometer Probe 3 Times
+[2026-10-22 18:48:34] Parked Spectrometer 
+[2026-10-22 18:48:43] Picked Up Spectrometer
+[2026-10-22 18:49:06] Spectrum recorded for vial A2 on Slot 2 at 40 mins
+[2026-10-22 18:49:28] Washed Spectrometer Probe 3 Times
+[2026-10-22 18:49:37] Parked Spectrometer 
+[2026-10-22 18:49:48] Picked Up Vacuum Gripper
+[2026-10-22 18:50:06] Put Lid to Samples
+[2026-10-22 18:50:25] Put Lid to Solvent
+[2026-10-22 18:50:33] Parked Vacuum Gripper
+[2026-10-22 18:51:40] Picked Up Vacuum Gripper
+[2026-10-22 18:52:03] Remove Lid From Solvent
+[2026-10-22 18:52:19] Remove Lid From Samples
+[2026-10-22 18:52:27] Parked Vacuum Gripper
+[2026-10-22 18:52:36] Picked Up Spectrometer
+[2026-10-22 18:53:01] Spectrum recorded for vial A1 on Slot 2 at 45 mins
+[2026-10-22 18:53:23] Washed Spectrometer Probe 3 Times
+[2026-10-22 18:53:32] Parked Spectrometer 
+[2026-10-22 18:53:41] Picked Up Spectrometer
+[2026-10-22 18:54:04] Spectrum recorded for vial A2 on Slot 2 at 45 mins
+[2026-10-22 18:54:25] Washed Spectrometer Probe 3 Times
+[2026-10-22 18:54:35] Parked Spectrometer 
+[2026-10-22 18:54:46] Picked Up Vacuum Gripper
+[2026-10-22 18:55:04] Put Lid to Samples
+[2026-10-22 18:55:22] Put Lid to Solvent
+[2026-10-22 18:55:30] Parked Vacuum Gripper
+[2026-10-22 18:56:41] Picked Up Vacuum Gripper
+[2026-10-22 18:57:02] Remove Lid From Solvent
+[2026-10-22 18:57:18] Remove Lid From Samples
+[2026-10-22 18:57:26] Parked Vacuum Gripper
+[2026-10-22 18:57:36] Picked Up Spectrometer
+[2026-10-22 18:58:01] Spectrum recorded for vial A1 on Slot 2 at 50 mins
+[2026-10-22 18:58:22] Washed Spectrometer Probe 3 Times
+[2026-10-22 18:58:31] Parked Spectrometer 
+[2026-10-22 18:58:40] Picked Up Spectrometer
+[2026-10-22 18:59:03] Spectrum recorded for vial A2 on Slot 2 at 50 mins
+[2026-10-22 18:59:25] Washed Spectrometer Probe 3 Times
+[2026-10-22 18:59:34] Parked Spectrometer 
+[2026-10-22 18:59:45] Picked Up Vacuum Gripper
+[2026-10-22 19:00:03] Put Lid to Samples
+[2026-10-22 19:00:21] Put Lid to Solvent
+[2026-10-22 19:00:29] Parked Vacuum Gripper
+[2026-10-22 19:01:40] Picked Up Vacuum Gripper
+[2026-10-22 19:02:02] Remove Lid From Solvent
+[2026-10-22 19:02:19] Remove Lid From Samples
+[2026-10-22 19:02:27] Parked Vacuum Gripper
+[2026-10-22 19:02:36] Picked Up Spectrometer
+[2026-10-22 19:03:01] Spectrum recorded for vial A1 on Slot 2 at 55 mins
+[2026-10-22 19:03:23] Washed Spectrometer Probe 3 Times
+[2026-10-22 19:03:33] Parked Spectrometer 
+[2026-10-22 19:03:42] Picked Up Spectrometer
+[2026-10-22 19:04:05] Spectrum recorded for vial A2 on Slot 2 at 55 mins
+[2026-10-22 19:04:28] Washed Spectrometer Probe 3 Times
+[2026-10-22 19:04:37] Parked Spectrometer 
+[2026-10-22 19:04:48] Picked Up Vacuum Gripper
+[2026-10-22 19:05:06] Put Lid to Samples
+[2026-10-22 19:05:24] Put Lid to Solvent
+[2026-10-22 19:05:32] Parked Vacuum Gripper
+[2026-10-22 19:06:40] Picked Up Vacuum Gripper
+[2026-10-22 19:07:02] Remove Lid From Solvent
+[2026-10-22 19:07:19] Remove Lid From Samples
+[2026-10-22 19:07:27] Parked Vacuum Gripper
+[2026-10-22 19:07:36] Picked Up Spectrometer
+[2026-10-22 19:08:01] Spectrum recorded for vial A1 on Slot 2 at 60 mins
+[2026-10-22 19:08:23] Washed Spectrometer Probe 3 Times
+[2026-10-22 19:08:32] Parked Spectrometer 
+[2026-10-22 19:08:41] Picked Up Spectrometer
+[2026-10-22 19:09:04] Spectrum recorded for vial A2 on Slot 2 at 60 mins
+[2026-10-22 19:09:25] Washed Spectrometer Probe 3 Times
+[2026-10-22 19:09:35] Parked Spectrometer 
+[2026-10-22 19:09:46] Picked Up Vacuum Gripper
+[2026-10-22 19:10:03] Put Lid to Samples
+[2026-10-22 19:10:22] Put Lid to Solvent
+[2026-10-22 19:10:30] Parked Vacuum Gripper
+[2026-10-22 19:10:30] Experiment Completed Successfully!!
