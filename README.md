@@ -1,4 +1,4 @@
-[![DOI](https://zenodo.org/badge/1102020512.svg)](https://doi.org/10.5281/zenodo.24985328)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24985328.svg)](https://doi.org/10.5281/zenodo.24985328)
 
 # Kinetics-aware control of autonomous batch synthesis
 
