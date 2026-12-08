@@ -4,7 +4,7 @@
 2. Campaign replay: the recorded Dataset/ batches are fed back to the loop in order. Every plan
    the loop writes must match the formulations, batch size and measurement interval of the batch
    that was actually run, the phase change must follow alpha(t1) > 0.5 after BO_4, and the run
-   must pause once the 20 vial positions are used. Two k_n values are replaced by the ones typed
+   must pause once the 20 vial positions are used. One k_n value is replaced by the one typed
    into Code/bayesian.ipynb (see CAMPAIGN_OVERRIDES).
 3. Simulated hardware: a stand-in Experiment with a stand-in Spectrometer on a synthetic ground
    truth exercises per-batch data folders, copied reference spectra, Well resets, vial-full and
@@ -23,10 +23,10 @@ import _offline_guard
 DATASET = Path(__file__).resolve().parents[2] / "Dataset"
 CAMPAIGN_ORDER = ["initial sampling", "BO_1", "BO-2", "BO-3", "BO_4", "BO-5", "BO-6", "BO-7", "BO-8"]
 CAMPAIGN_SEEDS = [[0.4, 4.9, 2.7], [7.9, 0.1, 0.0], [0.1, 0.1, 7.8], [3.8, 0.5, 3.7], [4.3, 3.7, 0.0]]
-# k_n values entered by hand in Code/bayesian.ipynb that the automatic pipeline does not reproduce:
-# BO-2 B1 was fitted with its 45-min reading removed (gualtieri.ipynb cell 110), and BO-7 A3 comes
-# from a rerun (BO_7_Zuyang_20251124_131926) that is not in Dataset/.
-CAMPAIGN_OVERRIDES = {("BO-2", "B1"): 0.026131, ("BO-7", "A3"): 1.94775}
+# The reported BO-7 A3 fit was obtained from this rerun.
+CAMPAIGN_BATCH_DIRS = {"BO-7": "BO_7_Zuyang_20251124_131926"}
+# BO-2 B1 was fitted with its 45-min reading removed (gualtieri.ipynb cell 110).
+CAMPAIGN_OVERRIDES = {("BO-2", "B1"): 0.026131}
 
 
 def _volumes(entries) -> list:
@@ -56,7 +56,11 @@ class ReplayExperiment:
     def make_batch(self, plan_path: str) -> None:
         plan = json.loads(Path(plan_path).read_text(encoding="utf-8"))
         _, planned = _plan_volumes(plan)
-        batch = next(p for p in DATASET.iterdir() if p.is_dir() and p.name.startswith(CAMPAIGN_ORDER[self.n] + "_"))
+        batch_name = CAMPAIGN_ORDER[self.n]
+        if batch_name in CAMPAIGN_BATCH_DIRS:
+            batch = DATASET / CAMPAIGN_BATCH_DIRS[batch_name]
+        else:
+            batch = next(p for p in DATASET.iterdir() if p.is_dir() and p.name.startswith(batch_name + "_"))
         recipes = json.loads((batch / "mof_recipes.json").read_text(encoding="utf-8"))
         recorded = _volumes([r[k]["volume_ml"] for k in ("metal_precursor", "organic_precursor", "solvent")]
                             for r in recipes.values())
