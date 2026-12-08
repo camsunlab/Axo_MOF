@@ -25,4 +25,4 @@ Select the Python kernel for that environment and run all cells. The figures are
 | 5c | The [BO-5 A1 spectrum](../Dataset/BO-5_Zuyang_20251121_140707/spectra/A1.csv) and [acquisition log](../Dataset/BO-5_Zuyang_20251121_140707/operations_log.txt) are used to fit both series at their recorded elapsed times. |
 | 5e | The [repeat-measurement table](../Dataset/figure_inputs/fig5e.csv) records the reported rate, comparison refit, and the spectrum and log paths for each repeat. The additional [Cambridge measurements](../Dataset/ZIF67_repeats/raw/) are included in the repository. |
 
-Paths in the two input tables are relative to `Dataset/`. The recorded objective values are retained where the paper plots them, including unresolved fixed-execution estimates in Fig. 5d. For the medium reaction in Fig. 3f, the original point at the 75 min monitoring duration evaluates that fit at the 60 min visit. The notebook documents this evaluation and the value at the last visit.
+Paths in the two input tables are relative to `Dataset/`. The recorded objective values are retained where the paper plots them, including unresolved fixed-execution estimates in Fig. 5d.
