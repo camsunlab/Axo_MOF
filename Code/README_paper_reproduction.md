@@ -1,28 +1,22 @@
-# Main figure reproduction
+# Reproducing the main figures
 
-Open [the executed notebook](reproduce_paper.ipynb) to read the code and preview the figures. The notebook covers the data-driven panels 2e, 3a, 3c–g, 4b–c and 5a–h. It shows the three spectra plots for Fig. 3a separately. The code generates the underlying plots used for manuscript assembly.
-
-## Run the notebook
-
-Use Python 3.12 and run these commands from the repository root.
+Use Python 3.12. From the [repository root](../), run
 
 ```sh
-python -m pip install -r Code/requirements-offline.txt seaborn==0.13.2
-python -m pip install --no-deps --no-build-isolation -e ./Code
+python -m pip install -r Code/requirements-offline.txt
 python -m jupyter lab Code/reproduce_paper.ipynb
 ```
 
-Select the Python kernel for that environment and run all cells. The figures are saved to `paper_outputs_v5/`. The layout for Fig. 5g also sets the size and fonts of Fig. 5e and Fig. 5h.
-
-## Data sources
+Run all cells in [reproduce_paper.ipynb](reproduce_paper.ipynb) in order. Figures and source tables are written to `paper_outputs_v5/`.
 
 | Panels | Inputs |
 | --- | --- |
-| 2e and 3a | The [initial sampling batch](../Dataset/initial%20sampling_Zuyang_20251106_124700/) provides the tool log and UV–Vis spectra. |
-| 3c–g | The [three source runs](reproduce_paper.ipynb) supply the 400 nm traces and logged times. The [Gualtieri module](src/science_jubilee/analysis/gualtieri.py) fits the complete, truncated and downsampled series. |
-| 4b–c and 5f–h | The [five-vial log](../Dataset/BO_1_Zuyang_20251108_130920/operations_log.txt) and the [two-vial log](../Dataset/BO-5_Zuyang_20251121_140707/operations_log.txt) document the batch schedules. The manual handling time (2 min per vial) is an estimate. |
-| 5a, 5b and 5d | The [campaign table](../Dataset/figure_inputs/zif67_campaign_scores.csv) records the kinetic objective and spectrum path for each unique experiment. Fig. 5a reads the compositions from the corresponding `mof_recipes.json` files. |
-| 5c | The [BO-5 A1 spectrum](../Dataset/BO-5_Zuyang_20251121_140707/spectra/A1.csv) and [acquisition log](../Dataset/BO-5_Zuyang_20251121_140707/operations_log.txt) are used to fit both series at their recorded elapsed times. |
-| 5e | The [repeat-measurement table](../Dataset/figure_inputs/fig5e.csv) records the reported rate, comparison refit, and the spectrum and log paths for each repeat. The additional [Cambridge measurements](../Dataset/ZIF67_repeats/raw/) are included in the repository. |
+| 2e, 3a | [Initial batch](../Dataset/initial%20sampling_Zuyang_20251106_124700/) operation log and UV–Vis spectra |
+| 3c–g, 5c | Recorded spectra and acquisition times, analysed with the [Gualtieri model](src/science_jubilee/analysis/gualtieri.py) |
+| 4b–c, 5g–i | [Five-vial](../Dataset/BO_1_Zuyang_20251108_130920/operations_log.txt) and [two-vial](../Dataset/BO-5_Zuyang_20251121_140707/operations_log.txt) schedules and campaign logs |
+| 5a–b, 5d–e | [ZIF-67 campaign scores](../Dataset/figure_inputs/zif67_campaign_scores.csv) and corresponding formulation files |
+| 5e–f | [Run index](../Dataset/figure_inputs/fig5e.csv) identifying the University of Washington (UW) experiments and University of Cambridge (UCAM) repeats |
 
-Paths in the two input tables are relative to `Dataset/`. The recorded objective values are retained where the paper plots them, including unresolved fixed-execution estimates in Fig. 5d.
+In Fig. 5f and `fig5f_source_data.csv`, the notebook uses `UCAM` for runs recorded as `Cambridge` in the run index. The three UCAM repeats are numbered by acquisition date and vial.
+
+For Fig. 4b, the manual handling time (2 min per vial) is an estimate. The robotic preparation times are calculated from the logs.
