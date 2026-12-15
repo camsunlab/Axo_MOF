@@ -1,4 +1,4 @@
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24985328.svg)](https://doi.org/10.5281/zenodo.24985328)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25230149.svg)](https://doi.org/10.5281/zenodo.25230149)
 
 # Kinetics-aware control of autonomous batch synthesis
 
@@ -408,7 +408,7 @@ The fixed-execution folder contains the two added five-vial batches; earlier and
 
 ### Archived Release
 
-The source code and recorded datasets are archived on [Zenodo (DOI: 10.5281/zenodo.24985328)](https://doi.org/10.5281/zenodo.24985328). This DOI identifies the earlier release published on 8 December 2026. Record the Git commit or release tag used for an analysis and cite its matching archived version when available.
+The source code and experimental datasets supporting the revised manuscript are archived on [Zenodo](https://doi.org/10.5281/zenodo.25230149) (Git commit `fbe4e57`).
 
 ---
 
